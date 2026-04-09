@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reports</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Excel Library -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  
+<div class="sidebar">
+  <h3>School Panel</h3>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+  <a href="reports.html">Reports</a>
+</div>
+
+<div class="content">
+
+<h2>Reports</h2>
+
+<div class="card">
+  <h3>Total Students</h3>
+  <p id="rTotalStudents">0</p>
+</div>
+
+<div class="card">
+  <h3>Total Teachers</h3>
+  <p id="rTotalTeachers">0</p>
+</div>
+
+<div class="card">
+  <h3>Total Fee Collected</h3>
+  <p id="rTotalFee">0</p>
+</div>
+
+<div class="card">
+  <h3>Total Salary Expense</h3>
+  <p id="rTotalSalary">0</p>
+</div>
+
+<br>
+
+<button onclick="printReport()">Print</button>
+<button onclick="exportExcel()">Export Excel</button>
+<input type="month" id="reportMonth">
+<button onclick="filterReport()">Filter</button>
+
+<br><br>
+
+<h3>Students Report</h3>
+<table id="studentsReportTable" border="1"></table>
+
+<br><br>
+
+<h3>Teachers Report</h3>
+<table id="teachersReportTable" border="1"></table>
+
+</div>
+<canvas id="myChart"></canvas>
+<script src="js/app.js"></script>
+<script>
+loadReports();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>

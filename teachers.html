@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Teachers</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+  <a href="reports.html">Reports</a>
+</div>
+
+<div class="content">
+<h2>Teachers</h2>
+
+<input id="tName" placeholder="Name">
+<input id="tQualification" placeholder="Qualification">
+<input id="tID" placeholder="ID Card Number">
+<input id="tContact" placeholder="Contact">
+<input id="tAddress" placeholder="Address">
+
+<!-- Joining Date -->
+<input type="date" id="tJoining">
+
+<!-- Monthly Salary -->
+<input type="number" id="tSalary" placeholder="Monthly Salary">
+
+<select id="tSalaryStatus">
+  <option value="Paid">Paid</option>
+  <option value="Unpaid">Unpaid</option>
+</select>
+
+<button onclick="addTeacher()">Add Teacher</button>
+
+<br><br>
+
+<table border="1" width="100%">
+<thead>
+<tr>
+<th>Name</th>
+<th>Qualification</th>
+<th>ID</th>
+<th>Contact</th>
+<th>Address</th>
+<th>Joining date</th>
+<th>Monthly Salary</th>
+<th>Salary Status</th>
+<th>Attendance</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="teacherTable"></tbody>
+</table>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

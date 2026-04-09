@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Students</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="teachers.html">Teachers</a>
+  <a href="reports.html">Reports</a>
+</div>
+
+<div class="content">
+<h2>Students</h2>
+
+<input id="sName" placeholder="Name">
+<input id="sFather" placeholder="Father Name">
+<input id="sID" placeholder="ID Card Number">
+<input id="sContact" placeholder="Contact">
+<input id="sAddress" placeholder="Address">
+
+<!-- Joining Date -->
+<input type="date" id="sJoining">
+
+<!-- Monthly Fee -->
+<input type="number" id="sFee" placeholder="Monthly Fee">
+
+<!-- Fee Status -->
+<select id="sFeeStatus">
+  <option value="Paid">Paid</option>
+  <option value="Unpaid">Unpaid</option>
+</select>
+
+<button onclick="addStudent()">Add Student</button>
+
+<br>
+<input type="text" id="searchStudent" placeholder="Search Student..." onkeyup="searchStudent()"><br>
+
+<table border="1" width="100%">
+<thead>
+<tr>
+<th>Name</th>
+<th>Father</th>
+<th>ID</th>
+<th>Contact</th>
+<th>Address</th>
+<th>Joining date</th>
+<th>Monthly Fee</th>
+<th>Fee Status</th>
+<th>Attendance</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody id="studentTable"></tbody>
+</table>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
